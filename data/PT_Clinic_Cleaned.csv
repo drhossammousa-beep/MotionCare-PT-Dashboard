@@ -1,0 +1,321 @@
+Patient_ID,Age,Diagnosis,Therapist,Planned_Sessions,Attended_Sessions,Drop_Reason,Missed_Sessions,Cost_Per_Session,Additional_devices,Additional_Device_Cost,Patient_Rating,Treatment_Start_Date,Diagnosis_Clean,Diagnosis_Category,Drop_Reason_Clean,Drop_Reason_Category,Attendance_Rate,Actual_Revenue,Potential_Revenue,Revenue_Lost
+PT-1001,21,ankle sprain,Dr. Sara Maged,8,1,SCHEDULING,7,300,No device,0,1,2025-02-21,Ankle Sprain,Ankle/Foot problems,Scheduling,Scheduling Issues,12.5,300,2400,2100
+PT-1002,24,Patellar tendinopthy,Dr. Haneen Tarek,12,7,improved,5,300,No device,0,5,2025-01-28,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,58.333333333333336,2100,3600,1500
+PT-1003,29,Neck muscle strain ,Dr. Haneen Tarek,20,19,pain ,1,300,Laser,200,5,2025-06-25,Neck Muscle Strain,Spine problems,Pain,Clinical Issues,95.0,9500,10000,500
+PT-1004,69,"ACL injry, meniscus  injury",Dr. Ahmed Samir,16,2,scheduling,14,450,Tecar,500,1,2025-11-20,ACL Injury + Meniscus Injury,Knee problems,Scheduling,Scheduling Issues,12.5,1900,15200,13300
+PT-1005,25,Plantar Fasciopathy,Dr. Haneen Tarek,12,11,Lack of privacy,1,300,No device,0,5,2025-04-26,Plantar Fasciopathy,Ankle/Foot problems,Privacy,Privacy Issues,91.66666666666666,3300,3600,300
+PT-1006,70,lumbar muscle strain,Dr. Mahmoud Said,12,11, Improved ,1,300,Tecar,500,3,2025-07-05,Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,91.66666666666666,8800,9600,800
+PT-1007,64,"Low back pain , Lumbar Muscle  Strain ",Dr. Sara Maged,18,13,Improved,5,450,Tecar,500,4,2025-05-06,Low Back Pain + Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,72.22222222222221,12350,17100,4750
+PT-1008,39," rotator cuff tear , Shoulder impingment",Dr. Haneen Tarek,8,7, Improved ,1,450,Tecar,500,4,2025-03-14,Rotator Cuff Tear + Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,87.5,6650,7600,950
+PT-1009,63,cervical pain,Dr. Ahmed Samir,24,1,Work Schedule,23,300,Laser,200,1,2025-05-14,Cervical Pain,Spine problems,Work Schedule,Scheduling Issues,4.166666666666666,500,12000,11500
+PT-1010,58,Neck muscle strain ,Dr. Sara Maged,12,3,PRIVACY,9,300,No device,0,1,2025-08-22,Neck Muscle Strain,Spine problems,Privacy,Privacy Issues,25.0,900,3600,2700
+PT-1011,56,knee arthritis,Dr. Haneen Tarek,16,16,improved,0,300,Shockwave,500,4,2025-04-11,Knee Arthritis,Knee problems,Improved,Improved/Completed,100.0,12800,12800,0
+PT-1012,23,supraspinatus tendinopathy,Dr. Haneen Tarek,12,7,Improved,5,300,Shockwave,500,3,2025-03-05,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,58.333333333333336,5600,9600,4000
+PT-1013,30,"Groin Injury, Hamstring Injur",Dr. Sara Maged,24,23, Improved ,1,450,Tecar,500,5,2025-02-15,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,95.83333333333334,21850,22800,950
+PT-1014,35,cervical pain / Neck Muscle Strain,Dr. Mahmoud Said,10,8,WORK SCHEDULE,2,450,Tecar,500,3,2025-07-03,Cervical Pain + Neck Muscle Strain,Spine problems,Work Schedule,Scheduling Issues,80.0,7600,9500,1900
+PT-1015,69,ACL injry,Dr. Haneen Tarek,16,10,Waiting Time,6,300,Laser,200,3,2025-09-25,ACL Injury,Knee problems,Waiting Time,Service Issues,62.5,5000,8000,3000
+PT-1016,27,Supraspinatus Tendinopathy,Dr. Haneen Tarek,16,13,improved,3,300,Shockwave,500,3,2025-02-06,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,81.25,10400,12800,2400
+PT-1017,60,Plantar Fasciopthy,Dr. Mahmoud Said,12,5,Cost,7,300,No device,0,2,2025-12-06,Plantar Fasciopathy,Ankle/Foot problems,Cost,Financial Issues,41.66666666666667,1500,3600,2100
+PT-1018,67,Hamstring Injury & Lumbar Muscle Strain,Dr. Mohamed Ali,8,7,WAITING TIME,1,450,Tecar,500,5,2025-12-26,Hamstring Injury + Lumbar Muscle Strain,Muscle injuries + Spine problems,Waiting Time,Service Issues,87.5,6650,7600,950
+PT-1019,61,Lumbar Muscle Strain,Dr. Sara Maged,18,12,Personal Reason,6,300,Tecar,500,4,2025-11-26,Lumbar Muscle Strain,Spine problems,Personal Reasons,Personal/Transportation,66.66666666666666,9600,14400,4800
+PT-1020,59,Rotator cuff teer,Dr. Sara Maged,12,8,improved,4,300,Tecar,500,3,2025-02-12,Rotator Cuff Tear,Shoulder problems,Improved,Improved/Completed,66.66666666666666,6400,9600,3200
+PT-1021,55," ankle sprain, achilles tendinopathy",Dr. Sara Maged,16,9,IMPROVED,7,450,Shockwave,500,5,2025-07-13,Ankle Sprain + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,56.25,8550,15200,6650
+PT-1022,68,hamstring injury,Dr. Mohamed Ali,12,6,Privacy,6,300,No device,0,2,2025-08-07,Hamstring Injury,Muscle injuries,Privacy,Privacy Issues,50.0,1800,3600,1800
+PT-1023,22,ankle sprain + achilles tendinopathy,Dr. Ahmed Samir,12,10,Personal Reason,2,450,Laser,200,4,2025-07-07,Ankle Sprain + Achilles Tendinopathy,Ankle/Foot problems,Personal Reasons,Personal/Transportation,83.33333333333334,6500,7800,1300
+PT-1024,45, Groin Injury ,Dr. Mahmoud Said,18,15,improved,3,300,Tecar,500,4,2025-06-04,Groin Injury,Muscle injuries,Improved,Improved/Completed,83.33333333333334,12000,14400,2400
+PT-1025,57,Meniscus injur,Dr. Mohamed Ali,10,2,SCHEDULING ,8,300,No device,0,3,2025-09-17,Meniscus Injury,Knee problems,Scheduling,Scheduling Issues,20.0,600,3000,2400
+PT-1026,38,ACL injry,Dr. Haneen Tarek,24,18,Improved,6,300,Laser,200,4,2025-12-17,ACL Injury,Knee problems,Improved,Improved/Completed,75.0,9000,12000,3000
+PT-1027,24,acl injury + meniscus injury,Dr. Mahmoud Said,8,3,TRANSPORTATION,5,450,Tecar,500,2,2025-08-07,ACL Injury + Meniscus Injury,Knee problems,Transportation,Personal/Transportation,37.5,2850,7600,4750
+PT-1028,22, Shoulder Impingement,Dr. Ahmed Samir,10,8,Improved,2,300,Tecar,500,4,2025-04-27,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,80.0,6400,8000,1600
+PT-1029,42, rotator cuff tear ,Dr. Haneen Tarek,20,12,IMPROVED,8,300,Tecar,500,3,2025-09-05,Rotator Cuff Tear,Shoulder problems,Improved,Improved/Completed,60.0,9600,16000,6400
+PT-1030,34,Plantar Fasciopthy,Dr. Ahmed Samir,10,7,Pain during treatment,3,300,Laser,200,4,2025-10-18,Plantar Fasciopathy,Ankle/Foot problems,Pain,Clinical Issues,70.0,3500,5000,1500
+PT-1031,36, Groin Injury ,Dr. Ahmed Samir,18,4,Privacy,14,300,Tecar,500,3,2025-07-06,Groin Injury,Muscle injuries,Privacy,Privacy Issues,22.22222222222222,3200,14400,11200
+PT-1032,31,Groin Injur,Dr. Mahmoud Said,10,9,improved,1,300,Laser,200,4,2025-07-26,Groin Injury,Muscle injuries,Improved,Improved/Completed,90.0,4500,5000,500
+PT-1033,56,Hamstring Injury,Dr. Sara Maged,10,5,transportation,5,300,Tecar,500,1,2025-12-14,Hamstring Injury,Muscle injuries,Transportation,Personal/Transportation,50.0,4000,8000,4000
+PT-1034,44,plantar fasciopathy,Dr. Haneen Tarek,8,1,Privacy,7,300,Shockwave,500,3,2025-07-15,Plantar Fasciopathy,Ankle/Foot problems,Privacy,Privacy Issues,12.5,800,6400,5600
+PT-1035,36,low back pain,Dr. Sara Maged,12,11,improved,1,300,No device,0,4,2025-07-06,Low Back Pain,Spine problems,Improved,Improved/Completed,91.66666666666666,3300,3600,300
+PT-1036,,Knee Arthritis + Meniscus injur,Dr. Sara Maged,12,9,IMPROVED,3,450,Tecar,500,4,2025-08-27,Knee Arthritis + Meniscus Injury,Knee problems,Improved,Improved/Completed,75.0,8550,11400,2850
+PT-1037,45,patellar tendinopathy,Dr. Mohamed Ali,16,13,scheduling,3,300,No device,0,4,2025-07-18,Patellar Tendinopathy,Knee problems,Scheduling,Scheduling Issues,81.25,3900,4800,900
+PT-1038,53,hamstring injury & Lumbar Muscle  Strain,Dr. Haneen Tarek,12,12,Improved,0,450,Tecar,500,5,2025-03-12,Hamstring Injury + Lumbar Muscle Strain,Muscle injuries + Spine problems,Improved,Improved/Completed,100.0,11400,11400,0
+PT-1039,70,neck muscle strain,Dr. Mahmoud Said,16,13, Improved ,3,300,No device,0,5,2025-01-06,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,81.25,3900,4800,900
+PT-1040,49,lumbar muscle strain,Dr. Mohamed Ali,12,8,NO PROGRESS,4,300,Laser,200,3,2025-07-08,Lumbar Muscle Strain,Spine problems,No Progress,Clinical Issues,66.66666666666666,4000,6000,2000
+PT-1041,42,Ankle sprian,Dr. Mohamed Ali,10,10,IMPROVED,0,300,No device,0,3,2025-02-28,Ankle Sprain,Ankle/Foot problems,Improved,Improved/Completed,100.0,3000,3000,0
+PT-1042,42,patellar tendinopathy,Dr. Haneen Tarek,24,19, Improved ,5,300,Tecar,500,4,2025-06-16,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,79.16666666666666,15200,19200,4000
+PT-1043,31,meniscus injury,Dr. Haneen Tarek,18,18,IMPROVED,0,300,No device,0,4,2025-07-11,Meniscus Injury,Knee problems,Improved,Improved/Completed,100.0,5400,5400,0
+PT-1044,63,Ankle sprian,Dr. Haneen Tarek,8,8,Lack of privacy,0,300,No device,0,4,2025-10-17,Ankle Sprain,Ankle/Foot problems,Privacy,Privacy Issues,100.0,2400,2400,0
+PT-1045,32, groin injury + Hamstring Injur,Dr. Mahmoud Said,20,11,Improved,9,450,Tecar,500,3,2025-12-29,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,55.00000000000001,10450,19000,8550
+PT-1046,23, ACL Injury / meniscus  injury,Dr. Sara Maged,10,9,Long waiting,1,450,Tecar,500,5,2025-11-17,ACL Injury + Meniscus Injury,Knee problems,Waiting Time,Service Issues,90.0,8550,9500,950
+PT-1047,36,"Knee Arthritis, meniscus  injury",Dr. Haneen Tarek,18,13,IMPROVED,5,450,Laser,200,4,2025-08-24,Knee Arthritis + Meniscus Injury,Knee problems,Improved,Improved/Completed,72.22222222222221,8450,11700,3250
+PT-1048,28,Lumbar Muscle  Strain,Dr. Mahmoud Said,10,8,Personal reasons,2,300,Tecar,500,5,2025-08-29,Lumbar Muscle Strain,Spine problems,Personal Reasons,Personal/Transportation,80.0,6400,8000,1600
+PT-1049,18,Patellar Tendinopathy,Dr. Mahmoud Said,18,7,Personal Reason,11,300,No device,0,3,2025-03-17,Patellar Tendinopathy,Knee problems,Personal Reasons,Personal/Transportation,38.88888888888889,2100,5400,3300
+PT-1050,46,Rotator Cuff Tear + Shoulder Impingement,Dr. Ahmed Samir,10,2,privacy,8,450,Laser,200,1,2025-10-18,Rotator Cuff Tear + Shoulder Impingement,Shoulder problems,Privacy,Privacy Issues,20.0,1300,6500,5200
+PT-1051,69, Groin Injury  / hamstring injury,Dr. Haneen Tarek,16,14,IMPROVED,2,450,Laser,200,3,2025-04-25,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,87.5,9100,10400,1300
+PT-1052,21,Knee Arthritis & Patellar tendinopthy,Dr. Haneen Tarek,20,18,improved,2,450,Shockwave,500,3,2025-07-13,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,90.0,17100,19000,1900
+PT-1053,21,Knee arthrits,Dr. Mohamed Ali,12,8,Improved,4,300,Tecar,500,3,2025-06-17,Knee Arthritis,Knee problems,Improved,Improved/Completed,66.66666666666666,6400,9600,3200
+PT-1054,29, Cervical Pain + neck muscle strain ,Dr. Ahmed Samir,12,12,improved,0,450,Tecar,500,4,2025-03-03,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,100.0,11400,11400,0
+PT-1055,50,shoulder impingement,Dr. Mahmoud Said,12,6,work schedule,6,300,Shockwave,500,3,2025-01-09,Shoulder Impingement,Shoulder problems,Work Schedule,Scheduling Issues,50.0,4800,9600,4800
+PT-1056,59,"Knee arthrits, Meniscus Injury",Dr. Mohamed Ali,18,4,Lack of privacy,14,450,Tecar,500,2,2025-01-25,Knee Arthritis + Meniscus Injury,Knee problems,Privacy,Privacy Issues,22.22222222222222,3800,17100,13300
+PT-1057,18,Supraspinatus Tendinopathy,Dr. Mohamed Ali,16,16,improved,0,300,Shockwave,500,5,2025-10-31,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,100.0,12800,12800,0
+PT-1058,70,Low back pain ,Dr. Sara Maged,18,15,Too expensive,3,300,Tecar,500,5,2025-10-17,Low Back Pain,Spine problems,Cost,Financial Issues,83.33333333333334,12000,14400,2400
+PT-1059,39,hamstring injury,Dr. Sara Maged,20,2,Personal Reason,18,300,Tecar,500,2,2025-11-28,Hamstring Injury,Muscle injuries,Personal Reasons,Personal/Transportation,10.0,1600,16000,14400
+PT-1060,55, ACL Injury,Dr. Sara Maged,12,11,improved,1,300,No device,0,4,2025-12-23,ACL Injury,Knee problems,Improved,Improved/Completed,91.66666666666666,3300,3600,300
+PT-1061,18, ACL Injury,Dr. Haneen Tarek,10,7,IMPROVED,3,300,Tecar,500,4,2025-04-21,ACL Injury,Knee problems,Improved,Improved/Completed,70.0,5600,8000,2400
+PT-1062,52,shoulder impingement + supraspinatus tendinopathy,Dr. Sara Maged,18,3,Cost,15,450,Shockwave,500,1,2025-08-23,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,Cost,Financial Issues,16.666666666666664,2850,17100,14250
+PT-1063,69,Plantar Fasciopathy + Achilles Tendinopathy,Dr. Mohamed Ali,16,11, Improved ,5,450,Shockwave,500,4,2025-12-05,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,68.75,10450,15200,4750
+PT-1064,27,Neck Muscle Strain,Dr. Mahmoud Said,12,10,Cost,2,300,Laser,200,4,2025-08-28,Neck Muscle Strain,Spine problems,Cost,Financial Issues,83.33333333333334,5000,6000,1000
+PT-1065,68,Groin Injur,Dr. Mohamed Ali,24,23,NO PROGRESS,1,300,Tecar,500,4,2025-05-16,Groin Injury,Muscle injuries,No Progress,Clinical Issues,95.83333333333334,18400,19200,800
+PT-1066,49,Groin Injury,Dr. Haneen Tarek,24,23,Privacy,1,300,No device,0,4,2025-02-14,Groin Injury,Muscle injuries,Privacy,Privacy Issues,95.83333333333334,6900,7200,300
+PT-1067,55,Meniscus Injury,Dr. Ahmed Samir,10,6, Improved ,4,300,No device,0,3,2025-07-11,Meniscus Injury,Knee problems,Improved,Improved/Completed,60.0,1800,3000,1200
+PT-1068,26,meniscus  injury,Dr. Sara Maged,18,13, Improved ,5,300,No device,0,4,2025-09-10,Meniscus Injury,Knee problems,Improved,Improved/Completed,72.22222222222221,3900,5400,1500
+PT-1069,70,cervical pain + Neck muscle strain ,Dr. Mahmoud Said,24,16, Improved ,8,450,Tecar,500,3,2025-04-04,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,66.66666666666666,15200,22800,7600
+PT-1070,58, ACL Injury & meniscus  injury ,Dr. Ahmed Samir,12,8, Improved ,4,450,Tecar,500,4,2025-07-02,ACL Injury + Meniscus Injury,Knee problems,Improved,Improved/Completed,66.66666666666666,7600,11400,3800
+PT-1071,68," Groin Injur, Hamstring Injury  ",Dr. Sara Maged,12,10,Personal,2,450,Tecar,500,4,2025-07-23,Groin Injury + Hamstring Injury,Muscle injuries,Personal Reasons,Personal/Transportation,83.33333333333334,9500,11400,1900
+PT-1072,67,"Plantar Fasciopthy, Achilles tendinopthy",Dr. Mahmoud Said,16,12,Too expensive,4,450,Laser,200,4,2025-09-04,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,Cost,Financial Issues,75.0,7800,10400,2600
+PT-1073,66, ACL Injury,Dr. Ahmed Samir,10,10,Lack of privacy,0,300,No device,0,5,2025-07-13,ACL Injury,Knee problems,Privacy,Privacy Issues,100.0,3000,3000,0
+PT-1074,59,Supraspinatus tendinopthy,Dr. Sara Maged,18,15,Personal reasons,3,300,No device,0,4,2025-02-02,Supraspinatus Tendinopathy,Shoulder problems,Personal Reasons,Personal/Transportation,83.33333333333334,4500,5400,900
+PT-1075,22, ACL Injury & Meniscus Injury,Dr. Haneen Tarek,12,11,improved,1,450,Tecar,500,3,2025-10-01,ACL Injury + Meniscus Injury,Knee problems,Improved,Improved/Completed,91.66666666666666,10450,11400,950
+PT-1076,52,meniscus  injury,Dr. Mohamed Ali,10,8,pain ,2,300,Laser,200,4,2025-02-08,Meniscus Injury,Knee problems,Pain,Clinical Issues,80.0,4000,5000,1000
+PT-1077,32,knee arthritis,Dr. Sara Maged,20,17,No progress,3,300,No device,0,4,2025-02-22,Knee Arthritis,Knee problems,No Progress,Clinical Issues,85.0,5100,6000,900
+PT-1078,57, ACL Injury,Dr. Mohamed Ali,10,7,Pain,3,300,Shockwave,500,4,2025-06-18,ACL Injury,Knee problems,Pain,Clinical Issues,70.0,5600,8000,2400
+PT-1079,54,patellar tendinopathy,Dr. Haneen Tarek,10,7,IMPROVED,3,300,No device,0,5,2025-11-18,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,70.0,2100,3000,900
+PT-1080,, knee arthritis ,Dr. Sara Maged,8,1,Cost,7,300,Shockwave,500,2,2025-05-09,Knee Arthritis,Knee problems,Cost,Financial Issues,12.5,800,6400,5600
+PT-1081,47,rotator cuff tear / Shoulder impingment,Dr. Sara Maged,10,9,scheduling,1,450,Shockwave,500,5,2025-03-24,Rotator Cuff Tear + Shoulder Impingement,Shoulder problems,Scheduling,Scheduling Issues,90.0,8550,9500,950
+PT-1082,54,Low back pain  + Lumbar Muscle Strain,Dr. Sara Maged,8,4,cost ,4,450,Laser,200,1,2025-06-19,Low Back Pain + Lumbar Muscle Strain,Spine problems,Cost,Financial Issues,50.0,2600,5200,2600
+PT-1083,53,low  back pain,Dr. Haneen Tarek,8,8,improved,0,300,No device,0,5,2025-12-17,Low Back Pain,Spine problems,Improved,Improved/Completed,100.0,2400,2400,0
+PT-1084,47,lumbar muscle strain,Dr. Mohamed Ali,16,15, Improved ,1,300,Tecar,500,5,2025-03-07,Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,93.75,12000,12800,800
+PT-1085,19,neck muscle strain,Dr. Mohamed Ali,24,21,Improved,3,300,Laser,200,3,2025-03-15,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,87.5,10500,12000,1500
+PT-1086,28,meniscus injury,Dr. Mahmoud Said,16,11,IMPROVED,5,300,Tecar,500,5,2025-09-30,Meniscus Injury,Knee problems,Improved,Improved/Completed,68.75,8800,12800,4000
+PT-1087,61," knee arthritis , meniscus injury",Dr. Mohamed Ali,24,19,No Progress,5,450,Tecar,500,3,2025-05-25,Knee Arthritis + Meniscus Injury,Knee problems,No Progress,Clinical Issues,79.16666666666666,18050,22800,4750
+PT-1088,48,low  back pain,Dr. Mohamed Ali,10,8,improved,2,300,No device,0,4,2025-12-06,Low Back Pain,Spine problems,Improved,Improved/Completed,80.0,2400,3000,600
+PT-1089,66,Knee arthrits / meniscus  injury,Dr. Ahmed Samir,18,18,IMPROVED,0,450,Tecar,500,4,2025-03-04,Knee Arthritis + Meniscus Injury,Knee problems,Improved,Improved/Completed,100.0,17100,17100,0
+PT-1090,49," plantar fasciopathy, Achilles tendinopthy",Dr. Ahmed Samir,8,4,No Progress,4,450,Shockwave,500,1,2025-09-09,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,No Progress,Clinical Issues,50.0,3800,7600,3800
+PT-1091,36, low  back pain + lumbar muscle strain,Dr. Ahmed Samir,24,11,Pain during treatment,13,450,Tecar,500,2,2025-02-22,Low Back Pain + Lumbar Muscle Strain,Spine problems,Pain,Clinical Issues,45.83333333333333,10450,22800,12350
+PT-1092,57,Patellar Tendinopathy,Dr. Mohamed Ali,16,10,PRIVACY,6,300,Laser,200,3,2025-08-27,Patellar Tendinopathy,Knee problems,Privacy,Privacy Issues,62.5,5000,8000,3000
+PT-1093,70,Hamstring Injur,Dr. Mahmoud Said,12,8,IMPROVED,4,300,Tecar,500,4,2025-03-27,Hamstring Injury,Muscle injuries,Improved,Improved/Completed,66.66666666666666,6400,9600,3200
+PT-1094,29, knee arthritis + Patellar tendinopthy,Dr. Mohamed Ali,12,11,Improved,1,450,Shockwave,500,5,2025-04-12,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,91.66666666666666,10450,11400,950
+PT-1095,52,Hamstring Injury ,Dr. Sara Maged,24,20,waiting time,4,300,Tecar,500,4,2025-12-10,Hamstring Injury,Muscle injuries,Waiting Time,Service Issues,83.33333333333334,16000,19200,3200
+PT-1096,51,neck muscle strain,Dr. Mahmoud Said,12,10, Improved ,2,300,Tecar,500,3,2025-06-03,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,83.33333333333334,8000,9600,1600
+PT-1097,50," ACL Injury, Meniscus Injury",Dr. Sara Maged,16,5,Personal Reason,11,450,Shockwave,500,2,2025-02-25,ACL Injury + Meniscus Injury,Knee problems,Personal Reasons,Personal/Transportation,31.25,4750,15200,10450
+PT-1098,70,Groin Injur,Dr. Ahmed Samir,16,11, Improved ,5,300,Tecar,500,4,2025-08-19,Groin Injury,Muscle injuries,Improved,Improved/Completed,68.75,8800,12800,4000
+PT-1099,42,neck muscle strain,Dr. Ahmed Samir,16,9,Pain,7,300,Tecar,500,5,2025-12-16,Neck Muscle Strain,Spine problems,Pain,Clinical Issues,56.25,7200,12800,5600
+PT-1100,33, ankle sprain,Dr. Sara Maged,10,8,Improved,2,300,No device,0,5,2025-05-16,Ankle Sprain,Ankle/Foot problems,Improved,Improved/Completed,80.0,2400,3000,600
+PT-1101,35,Plantar Fasciopthy / Achilles Tendinopathy,Dr. Mohamed Ali,10,6, Improved ,4,450,Shockwave,500,4,2025-06-21,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,60.0,5700,9500,3800
+PT-1102,52,Hamstring Injury,Dr. Mahmoud Said,16,13,COST,3,300,No device,0,4,2025-09-14,Hamstring Injury,Muscle injuries,Cost,Financial Issues,81.25,3900,4800,900
+PT-1103,34,Knee arthrits + Patellar tendinopthy,Dr. Ahmed Samir,10,10,Improved,0,450,Shockwave,500,4,2025-05-27,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,100.0,9500,9500,0
+PT-1104,23,Shoulder Impingement,Dr. Mohamed Ali,8,7,improved,1,300,Tecar,500,3,2025-05-07,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,87.5,5600,6400,800
+PT-1105,39, knee arthritis  / patellar tendinopathy,Dr. Haneen Tarek,16,12,IMPROVED,4,450,Shockwave,500,4,2025-01-09,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,75.0,11400,15200,3800
+PT-1106,19,Lumbar Muscle Strain,Dr. Mohamed Ali,12,8,IMPROVED,4,300,No device,0,4,2025-04-11,Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,66.66666666666666,2400,3600,1200
+PT-1107,48,Lumbar Muscle  Strain,Dr. Mohamed Ali,8,6,improved,2,300,Laser,200,4,2025-11-08,Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,75.0,3000,4000,1000
+PT-1108,40,groin injury + Hamstring Injur,Dr. Mohamed Ali,10,10,Waiting Time,0,450,Tecar,500,4,2025-02-08,Groin Injury + Hamstring Injury,Muscle injuries,Waiting Time,Service Issues,100.0,9500,9500,0
+PT-1109,21,Plantar Fasciopathy & Achilles Tendinopathy,Dr. Ahmed Samir,24,11,transportation,13,450,Shockwave,500,2,2025-10-15,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,Transportation,Personal/Transportation,45.83333333333333,10450,22800,12350
+PT-1110,30,groin injury,Dr. Mohamed Ali,12,9,improved,3,300,Tecar,500,4,2025-08-07,Groin Injury,Muscle injuries,Improved,Improved/Completed,75.0,7200,9600,2400
+PT-1111,39,Groin Injur,Dr. Mohamed Ali,24,16,improved,8,300,Tecar,500,5,2025-11-05,Groin Injury,Muscle injuries,Improved,Improved/Completed,66.66666666666666,12800,19200,6400
+PT-1112,60,Plantar Fasciopthy + Achilles Tendinopathy,Dr. Sara Maged,12,12,no progress ,0,450,Shockwave,500,4,2025-05-25,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,No Progress,Clinical Issues,100.0,11400,11400,0
+PT-1113,53,knee arthritis + Meniscus Injury,Dr. Mahmoud Said,16,5,pain ,11,450,Tecar,500,2,2025-11-07,Knee Arthritis + Meniscus Injury,Knee problems,Pain,Clinical Issues,31.25,4750,15200,10450
+PT-1114,40,plantar fasciopathy,Dr. Mahmoud Said,18,11,improved,7,300,Laser,200,4,2025-08-11,Plantar Fasciopathy,Ankle/Foot problems,Improved,Improved/Completed,61.111111111111114,5500,9000,3500
+PT-1115,61,"ACL Injury, patellar tendinopathy",Dr. Ahmed Samir,10,6, Improved ,4,450,Shockwave,500,4,2025-10-11,ACL Injury + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,60.0,5700,9500,3800
+PT-1116,22,low back pain & Lumbar Muscle  Strain,Dr. Haneen Tarek,10,7, Improved ,3,450,Tecar,500,4,2025-05-01,Low Back Pain + Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,70.0,6650,9500,2850
+PT-1117,62,Low Back Pain & Lumbar Muscle  Strain ,Dr. Ahmed Samir,12,2,Privacy,10,450,Tecar,500,3,2025-11-17,Low Back Pain + Lumbar Muscle Strain,Spine problems,Privacy,Privacy Issues,16.666666666666664,1900,11400,9500
+PT-1118,36,meniscus injury,Dr. Haneen Tarek,8,5,Pain,3,300,Laser,200,4,2025-07-22,Meniscus Injury,Knee problems,Pain,Clinical Issues,62.5,2500,4000,1500
+PT-1119,69, Groin Injury  & hamstring injury,Dr. Mohamed Ali,8,6, Improved ,2,450,Tecar,500,4,2025-08-06,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,75.0,5700,7600,1900
+PT-1120,20,Knee Arthritis,Dr. Mohamed Ali,10,9, Improved ,1,300,Tecar,500,4,2025-09-03,Knee Arthritis,Knee problems,Improved,Improved/Completed,90.0,7200,8000,800
+PT-1121,23,Plantar Fasciopthy,Dr. Sara Maged,16,11,IMPROVED,5,300,Laser,200,5,2025-04-27,Plantar Fasciopathy,Ankle/Foot problems,Improved,Improved/Completed,68.75,5500,8000,2500
+PT-1122,26,shoulder impingement,Dr. Ahmed Samir,16,12,IMPROVED,4,300,Laser,200,4,2025-09-26,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,75.0,6000,8000,2000
+PT-1123,49,meniscus injury,Dr. Sara Maged,24,21,improved,3,300,Laser,200,5,2025-08-30,Meniscus Injury,Knee problems,Improved,Improved/Completed,87.5,10500,12000,1500
+PT-1124,45,low back pain,Dr. Ahmed Samir,8,6, Improved ,2,300,No device,0,5,2025-02-26,Low Back Pain,Spine problems,Improved,Improved/Completed,75.0,1800,2400,600
+PT-1125,56,Supraspinatus Tendinopathy,Dr. Mohamed Ali,12,1,Privacy,11,300,Shockwave,500,1,2025-11-04,Supraspinatus Tendinopathy,Shoulder problems,Privacy,Privacy Issues,8.333333333333332,800,9600,8800
+PT-1126,70,Ankle sprian,Dr. Mahmoud Said,16,8,Cost,8,300,No device,0,2,2025-02-26,Ankle Sprain,Ankle/Foot problems,Cost,Financial Issues,50.0,2400,4800,2400
+PT-1127,64,shoulder impingement,Dr. Mahmoud Said,18,13,Improved,5,300,Tecar,500,4,2025-01-20,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,72.22222222222221,10400,14400,4000
+PT-1128,34,Plantar Fasciopthy,Dr. Ahmed Samir,16,6,privacy,10,300,Shockwave,500,1,2025-07-31,Plantar Fasciopathy,Ankle/Foot problems,Privacy,Privacy Issues,37.5,4800,12800,8000
+PT-1129,65,achilles tendinopathy,Dr. Mohamed Ali,16,13,IMPROVED,3,300,Laser,200,3,2025-03-10,Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,81.25,6500,8000,1500
+PT-1130,23,Lumbar Muscle  Strain,Dr. Mahmoud Said,12,11,No Progress,1,300,Tecar,500,4,2025-06-17,Lumbar Muscle Strain,Spine problems,No Progress,Clinical Issues,91.66666666666666,8800,9600,800
+PT-1131,39, Shoulder Impingement + Supraspinatus Tendinopathy,Dr. Sara Maged,16,10,Lack of privacy,6,450,Shockwave,500,4,2025-07-07,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,Privacy,Privacy Issues,62.5,9500,15200,5700
+PT-1132,50,Patellar tendinopthy,Dr. Haneen Tarek,10,5,PRIVACY,5,300,Tecar,500,1,2025-06-09,Patellar Tendinopathy,Knee problems,Privacy,Privacy Issues,50.0,4000,8000,4000
+PT-1133,44,Knee arthrits,Dr. Haneen Tarek,10,4,Cost,6,300,Tecar,500,1,2025-01-01,Knee Arthritis,Knee problems,Cost,Financial Issues,40.0,3200,8000,4800
+PT-1134,37,Knee arthrits,Dr. Mahmoud Said,10,6,improved,4,300,Shockwave,500,5,2025-03-21,Knee Arthritis,Knee problems,Improved,Improved/Completed,60.0,4800,8000,3200
+PT-1135,49,Rotator Cuff Tear,Dr. Sara Maged,18,16,SCHEDULING ,2,300,Shockwave,500,3,2025-01-12,Rotator Cuff Tear,Shoulder problems,Scheduling,Scheduling Issues,88.88888888888889,12800,14400,1600
+PT-1136,47,Supraspinatus tendinopthy,Dr. Mohamed Ali,8,8,improved,0,300,No device,0,4,2025-11-23,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,100.0,2400,2400,0
+PT-1137,42,Knee Arthritis,Dr. Haneen Tarek,20,11,IMPROVED,9,300,No device,0,5,2025-06-29,Knee Arthritis,Knee problems,Improved,Improved/Completed,55.00000000000001,3300,6000,2700
+PT-1138,70,acl injury,Dr. Ahmed Samir,8,1,TRANSPORTATION,7,300,No device,0,2,2025-09-16,ACL Injury,Knee problems,Transportation,Personal/Transportation,12.5,300,2400,2100
+PT-1139,59,knee arthritis / meniscus  injury,Dr. Haneen Tarek,8,4,Pain during treatment,4,450,Tecar,500,2,2025-07-20,Knee Arthritis + Meniscus Injury,Knee problems,Pain,Clinical Issues,50.0,3800,7600,3800
+PT-1140,24,"Rotator Cuff Tear, Shoulder impingment",Dr. Sara Maged,18,13,Improved,5,450,Laser,200,4,2025-11-20,Rotator Cuff Tear + Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,72.22222222222221,8450,11700,3250
+PT-1141,34,Lumbar Muscle Strain,Dr. Ahmed Samir,12,8,improved,4,300,Tecar,500,5,2025-05-22,Lumbar Muscle Strain,Spine problems,Improved,Improved/Completed,66.66666666666666,6400,9600,3200
+PT-1142,48,Knee Arthritis,Dr. Mahmoud Said,16,9,WAITING TIME,7,300,Tecar,500,5,2025-01-18,Knee Arthritis,Knee problems,Waiting Time,Service Issues,56.25,7200,12800,5600
+PT-1143,57,Low Back Pain,Dr. Mahmoud Said,10,7,scheduling,3,300,Shockwave,500,4,2025-06-20,Low Back Pain,Spine problems,Scheduling,Scheduling Issues,70.0,5600,8000,2400
+PT-1144,21,Shoulder impingment,Dr. Ahmed Samir,16,15, Improved ,1,300,Tecar,500,4,2025-11-26,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,93.75,12000,12800,800
+PT-1145,33,Hamstring Injury,Dr. Haneen Tarek,12,11,Improved,1,300,No device,0,3,2025-11-26,Hamstring Injury,Muscle injuries,Improved,Improved/Completed,91.66666666666666,3300,3600,300
+PT-1146,32,Lumbar Muscle  Strain,Dr. Mohamed Ali,10,5,Work Schedule,5,300,Tecar,500,3,2025-08-10,Lumbar Muscle Strain,Spine problems,Work Schedule,Scheduling Issues,50.0,4000,8000,4000
+PT-1147,34,Shoulder Impingement,Dr. Mahmoud Said,24,20,IMPROVED,4,300,No device,0,5,2025-04-04,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,83.33333333333334,6000,7200,1200
+PT-1148,59,Ankle sprian,Dr. Ahmed Samir,16,13,Work Schedule,3,300,Laser,200,4,2025-10-07,Ankle Sprain,Ankle/Foot problems,Work Schedule,Scheduling Issues,81.25,6500,8000,1500
+PT-1149,48,Neck muscle strain ,Dr. Ahmed Samir,8,7,PAIN,1,300,No device,0,4,2025-06-16,Neck Muscle Strain,Spine problems,Pain,Clinical Issues,87.5,2100,2400,300
+PT-1150,25,Neck muscle strain ,Dr. Ahmed Samir,8,5, Improved ,3,300,Shockwave,500,5,2025-09-25,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,62.5,4000,6400,2400
+PT-1151,61,"Groin Injur, Hamstring Injury",Dr. Haneen Tarek,16,15, Improved ,1,450,Tecar,500,4,2025-04-20,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,93.75,14250,15200,950
+PT-1152,34, Groin Injury ,Dr. Sara Maged,16,9,Too expensive,7,300,Tecar,500,4,2025-02-11,Groin Injury,Muscle injuries,Cost,Financial Issues,56.25,7200,12800,5600
+PT-1153,,low back pain,Dr. Mahmoud Said,8,7,Personal reasons,1,300,Tecar,500,4,2025-11-17,Low Back Pain,Spine problems,Personal Reasons,Personal/Transportation,87.5,5600,6400,800
+PT-1154,43,ACL Injury / Patellar tendinopthy,Dr. Ahmed Samir,10,9,Improved,1,450,Laser,200,3,2025-02-25,ACL Injury + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,90.0,5850,6500,650
+PT-1155,64,Hamstring Injury  & Lumbar Muscle Strain,Dr. Ahmed Samir,10,8,improved,2,450,Laser,200,5,2025-05-07,Hamstring Injury + Lumbar Muscle Strain,Muscle injuries + Spine problems,Improved,Improved/Completed,80.0,5200,6500,1300
+PT-1156,20,Knee Arthritis / meniscus injury,Dr. Sara Maged,18,2,pain ,16,450,Laser,200,2,2025-11-20,Knee Arthritis + Meniscus Injury,Knee problems,Pain,Clinical Issues,11.11111111111111,1300,11700,10400
+PT-1157,32,Achilles tendinopthy,Dr. Mahmoud Said,10,7,SCHEDULING ,3,300,No device,0,5,2025-07-29,Achilles Tendinopathy,Ankle/Foot problems,Scheduling,Scheduling Issues,70.0,2100,3000,900
+PT-1158,70, Cervical Pain + Neck muscle strain ,Dr. Ahmed Samir,10,6,Improved,4,450,Tecar,500,4,2025-10-09,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,60.0,5700,9500,3800
+PT-1159,64, Shoulder Impingement & supraspinatus tendinopathy,Dr. Mahmoud Said,18,11,improved,7,450,Shockwave,500,4,2025-10-24,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,61.111111111111114,10450,17100,6650
+PT-1160,62,Knee arthrits & patellar tendinopathy,Dr. Ahmed Samir,24,14,IMPROVED,10,450,Shockwave,500,5,2025-02-20,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,58.333333333333336,13300,22800,9500
+PT-1161,41,Ankle sprian / Achilles Tendinopathy,Dr. Ahmed Samir,10,10, Improved ,0,450,Shockwave,500,3,2025-12-22,Ankle Sprain + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,100.0,9500,9500,0
+PT-1162,22,"ankle sprain, Achilles Tendinopathy",Dr. Sara Maged,24,24, Improved ,0,450,Shockwave,500,3,2025-09-17,Ankle Sprain + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,100.0,22800,22800,0
+PT-1163,50,"Cervical Pain, Neck Muscle Strain",Dr. Ahmed Samir,12,12,Improved,0,450,Tecar,500,5,2025-09-10,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,100.0,11400,11400,0
+PT-1164,61,Plantar Fasciopthy + achilles tendinopathy,Dr. Sara Maged,12,1,no progress ,11,450,Shockwave,500,2,2025-05-27,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,No Progress,Clinical Issues,8.333333333333332,950,11400,10450
+PT-1165,30,meniscus injury,Dr. Haneen Tarek,12,11,IMPROVED,1,300,No device,0,4,2025-04-24,Meniscus Injury,Knee problems,Improved,Improved/Completed,91.66666666666666,3300,3600,300
+PT-1166,26,Hamstring Injury ,Dr. Haneen Tarek,8,8,IMPROVED,0,300,No device,0,4,2025-04-11,Hamstring Injury,Muscle injuries,Improved,Improved/Completed,100.0,2400,2400,0
+PT-1167,50,Groin Injur,Dr. Mohamed Ali,24,14,Improved,10,300,Tecar,500,5,2025-10-18,Groin Injury,Muscle injuries,Improved,Improved/Completed,58.333333333333336,11200,19200,8000
+PT-1168,48,patellar tendinopathy,Dr. Haneen Tarek,10,9,Waiting Time,1,300,Tecar,500,5,2025-08-15,Patellar Tendinopathy,Knee problems,Waiting Time,Service Issues,90.0,7200,8000,800
+PT-1169,60, ACL Injury,Dr. Mahmoud Said,18,10, Improved ,8,300,No device,0,5,2025-07-02,ACL Injury,Knee problems,Improved,Improved/Completed,55.55555555555556,3000,5400,2400
+PT-1170,52,Lumbar Muscle Strain,Dr. Mohamed Ali,8,3,TRANSPORTATION,5,300,No device,0,1,2025-05-30,Lumbar Muscle Strain,Spine problems,Transportation,Personal/Transportation,37.5,900,2400,1500
+PT-1171,29,"Hamstring Injury , Lumbar Muscle Strain",Dr. Sara Maged,20,14,Pain,6,450,Tecar,500,5,2025-07-13,Hamstring Injury + Lumbar Muscle Strain,Muscle injuries + Spine problems,Pain,Clinical Issues,70.0,13300,19000,5700
+PT-1172,21,Patellar tendinopthy,Dr. Mahmoud Said,16,8,NO PROGRESS,8,300,No device,0,3,2025-01-01,Patellar Tendinopathy,Knee problems,No Progress,Clinical Issues,50.0,2400,4800,2400
+PT-1173,68,Shoulder impingment / Supraspinatus Tendinopathy,Dr. Sara Maged,16,8,scheduling,8,450,Laser,200,2,2025-01-06,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,Scheduling,Scheduling Issues,50.0,5200,10400,5200
+PT-1174,35,Achilles Tendinopathy,Dr. Haneen Tarek,16,9,improved,7,300,Shockwave,500,4,2025-07-04,Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,56.25,7200,12800,5600
+PT-1175,49,Supraspinatus Tendinopathy,Dr. Ahmed Samir,8,7,WAITING TIME,1,300,Shockwave,500,5,2025-11-04,Supraspinatus Tendinopathy,Shoulder problems,Waiting Time,Service Issues,87.5,5600,6400,800
+PT-1176,27,Supraspinatus tendinopthy,Dr. Mahmoud Said,10,8, Improved ,2,300,Shockwave,500,3,2025-11-29,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,80.0,6400,8000,1600
+PT-1177,59,cervical pain,Dr. Ahmed Samir,18,15,privacy,3,300,Laser,200,3,2025-01-12,Cervical Pain,Spine problems,Privacy,Privacy Issues,83.33333333333334,7500,9000,1500
+PT-1178,18,plantar fasciopathy & Achilles tendinopthy,Dr. Mahmoud Said,12,7,Improved,5,450,Shockwave,500,3,2025-04-24,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,58.333333333333336,6650,11400,4750
+PT-1179,70,neck muscle strain,Dr. Ahmed Samir,24,18,IMPROVED,6,300,Laser,200,4,2025-03-03,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,75.0,9000,12000,3000
+PT-1180,57,Neck Muscle Strain,Dr. Mahmoud Said,8,8,IMPROVED,0,300,Tecar,500,4,2025-03-10,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,100.0,6400,6400,0
+PT-1181,40,ankle sprain,Dr. Ahmed Samir,18,14,Lack of privacy,4,300,No device,0,4,2025-05-06,Ankle Sprain,Ankle/Foot problems,Privacy,Privacy Issues,77.77777777777779,4200,5400,1200
+PT-1182,,low back pain,Dr. Ahmed Samir,20,1,cost ,19,300,Laser,200,1,2025-10-26,Low Back Pain,Spine problems,Cost,Financial Issues,5.0,500,10000,9500
+PT-1183,30,achilles tendinopathy,Dr. Haneen Tarek,12,4,No progress,8,300,Shockwave,500,1,2025-12-14,Achilles Tendinopathy,Ankle/Foot problems,No Progress,Clinical Issues,33.33333333333333,3200,9600,6400
+PT-1184,25,acl injury,Dr. Sara Maged,16,10,No progress,6,300,No device,0,5,2025-10-10,ACL Injury,Knee problems,No Progress,Clinical Issues,62.5,3000,4800,1800
+PT-1185,36," Shoulder Impingement, Supraspinatus tendinopthy",Dr. Mohamed Ali,12,10, Improved ,2,450,Shockwave,500,4,2025-07-09,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,83.33333333333334,9500,11400,1900
+PT-1186,21,Patellar Tendinopathy,Dr. Mohamed Ali,10,9,Improved,1,300,Shockwave,500,4,2025-08-20,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,90.0,7200,8000,800
+PT-1187,59," Cervical Pain, Neck muscle strain ",Dr. Ahmed Samir,8,8, Improved ,0,450,Tecar,500,4,2025-02-23,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,100.0,7600,7600,0
+PT-1188,61,knee arthritis,Dr. Ahmed Samir,16,15, Improved ,1,300,No device,0,4,2025-10-29,Knee Arthritis,Knee problems,Improved,Improved/Completed,93.75,4500,4800,300
+PT-1189,44,ankle sprain,Dr. Mahmoud Said,10,8, Improved ,2,300,Laser,200,5,2025-06-04,Ankle Sprain,Ankle/Foot problems,Improved,Improved/Completed,80.0,4000,5000,1000
+PT-1190,58,Patellar tendinopthy,Dr. Sara Maged,18,15,IMPROVED,3,300,Tecar,500,5,2025-06-30,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,83.33333333333334,12000,14400,2400
+PT-1191,65,Low Back Pain,Dr. Ahmed Samir,10,5,Privacy,5,300,Tecar,500,1,2025-04-04,Low Back Pain,Spine problems,Privacy,Privacy Issues,50.0,4000,8000,4000
+PT-1192,39,neck muscle strain,Dr. Sara Maged,20,7,TRANSPORTATION,13,300,No device,0,1,2025-08-09,Neck Muscle Strain,Spine problems,Transportation,Personal/Transportation,35.0,2100,6000,3900
+PT-1193,31, Cervical Pain,Dr. Haneen Tarek,12,6,Scheduling,6,300,Tecar,500,3,2025-06-19,Cervical Pain,Spine problems,Scheduling,Scheduling Issues,50.0,4800,9600,4800
+PT-1194,25,Groin Injury,Dr. Mohamed Ali,16,9,Pain,7,300,Laser,200,4,2025-12-27,Groin Injury,Muscle injuries,Pain,Clinical Issues,56.25,4500,8000,3500
+PT-1195,20,Plantar Fasciopathy,Dr. Ahmed Samir,12,5,work schedule,7,300,Shockwave,500,3,2025-11-03,Plantar Fasciopathy,Ankle/Foot problems,Work Schedule,Scheduling Issues,41.66666666666667,4000,9600,5600
+PT-1196,57,ACL Injury,Dr. Haneen Tarek,10,9,Privacy,1,300,No device,0,4,2025-04-07,ACL Injury,Knee problems,Privacy,Privacy Issues,90.0,2700,3000,300
+PT-1197,20,Patellar tendinopthy,Dr. Haneen Tarek,16,12, Improved ,4,300,Shockwave,500,4,2025-05-28,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,75.0,9600,12800,3200
+PT-1198,57,Hamstring Injury,Dr. Haneen Tarek,10,6,improved,4,300,Tecar,500,4,2025-12-12,Hamstring Injury,Muscle injuries,Improved,Improved/Completed,60.0,4800,8000,3200
+PT-1199,37,acl injury / patellar tendinopathy,Dr. Mohamed Ali,18,15,waiting time,3,450,Shockwave,500,5,2025-01-20,ACL Injury + Patellar Tendinopathy,Knee problems,Waiting Time,Service Issues,83.33333333333334,14250,17100,2850
+PT-1200,49, ACL Injury,Dr. Sara Maged,12,8,Scheduling,4,300,Laser,200,4,2025-03-11,ACL Injury,Knee problems,Scheduling,Scheduling Issues,66.66666666666666,4000,6000,2000
+PT-1201,43,Hamstring Injury,Dr. Sara Maged,18,18, Improved ,0,300,No device,0,4,2025-10-21,Hamstring Injury,Muscle injuries,Improved,Improved/Completed,100.0,5400,5400,0
+PT-1202,43,Plantar Fasciopthy,Dr. Mahmoud Said,20,12,SCHEDULING ,8,300,No device,0,5,2025-02-25,Plantar Fasciopathy,Ankle/Foot problems,Scheduling,Scheduling Issues,60.0,3600,6000,2400
+PT-1203,19, knee arthritis ,Dr. Ahmed Samir,12,6,TRANSPORTATION,6,300,Laser,200,1,2025-04-15,Knee Arthritis,Knee problems,Transportation,Personal/Transportation,50.0,3000,6000,3000
+PT-1204,67,Hamstring Injury ,Dr. Mahmoud Said,24,15, Improved ,9,300,Laser,200,4,2025-12-29,Hamstring Injury,Muscle injuries,Improved,Improved/Completed,62.5,7500,12000,4500
+PT-1205,70,low  back pain + Lumbar Muscle  Strain,Dr. Sara Maged,18,16,Pain during treatment,2,450,Laser,200,5,2025-07-29,Low Back Pain + Lumbar Muscle Strain,Spine problems,Pain,Clinical Issues,88.88888888888889,10400,11700,1300
+PT-1206,38,patellar tendinopathy,Dr. Ahmed Samir,8,6,improved,2,300,No device,0,5,2025-06-07,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,75.0,1800,2400,600
+PT-1207,49,Low Back Pain,Dr. Sara Maged,18,18,improved,0,300,No device,0,5,2025-05-27,Low Back Pain,Spine problems,Improved,Improved/Completed,100.0,5400,5400,0
+PT-1208,59, ACL Injury / Patellar tendinopthy,Dr. Haneen Tarek,20,3,Personal reasons,17,450,Shockwave,500,1,2025-02-24,ACL Injury + Patellar Tendinopathy,Knee problems,Personal Reasons,Personal/Transportation,15.0,2850,19000,16150
+PT-1209,32,Patellar tendinopthy,Dr. Ahmed Samir,18,17,Improved,1,300,Tecar,500,5,2025-07-12,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,94.44444444444444,13600,14400,800
+PT-1210,44,plantar fasciopathy,Dr. Sara Maged,20,20,Personal,0,300,Laser,200,5,2025-03-07,Plantar Fasciopathy,Ankle/Foot problems,Personal Reasons,Personal/Transportation,100.0,10000,10000,0
+PT-1211,40,Rotator Cuff Tear,Dr. Ahmed Samir,8,6,improved,2,300,No device,0,4,2025-07-25,Rotator Cuff Tear,Shoulder problems,Improved,Improved/Completed,75.0,1800,2400,600
+PT-1212,20,Shoulder impingment,Dr. Sara Maged,12,12,privacy,0,300,Laser,200,4,2025-07-01,Shoulder Impingement,Shoulder problems,Privacy,Privacy Issues,100.0,6000,6000,0
+PT-1213,44,Neck Muscle Strain,Dr. Mohamed Ali,24,15,Personal,9,300,Laser,200,4,2025-06-27,Neck Muscle Strain,Spine problems,Personal Reasons,Personal/Transportation,62.5,7500,12000,4500
+PT-1214,33,acl injury & meniscus injury,Dr. Sara Maged,18,11,improved,7,450,Shockwave,500,5,2025-06-18,ACL Injury + Meniscus Injury,Knee problems,Improved,Improved/Completed,61.111111111111114,10450,17100,6650
+PT-1215,60,achilles tendinopathy,Dr. Sara Maged,20,12,SCHEDULING ,8,300,Shockwave,500,4,2025-10-29,Achilles Tendinopathy,Ankle/Foot problems,Scheduling,Scheduling Issues,60.0,9600,16000,6400
+PT-1216,64, ACL Injury,Dr. Haneen Tarek,10,10,PAIN,0,300,Shockwave,500,3,2025-01-06,ACL Injury,Knee problems,Pain,Clinical Issues,100.0,8000,8000,0
+PT-1217,64,Rotator cuff teer,Dr. Haneen Tarek,12,3,SCHEDULING ,9,300,Tecar,500,2,2025-04-01,Rotator Cuff Tear,Shoulder problems,Scheduling,Scheduling Issues,25.0,2400,9600,7200
+PT-1218,34,Neck muscle strain ,Dr. Haneen Tarek,10,8,Improved,2,300,Tecar,500,3,2025-11-11,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,80.0,6400,8000,1600
+PT-1219,27,Cervical Pain,Dr. Sara Maged,8,1,Waiting Time,7,300,Tecar,500,2,2025-08-12,Cervical Pain,Spine problems,Waiting Time,Service Issues,12.5,800,6400,5600
+PT-1220,31, Hamstring Injury + Lumbar Muscle Strain,Dr. Mohamed Ali,24,19, Improved ,5,450,Laser,200,3,2025-11-11,Hamstring Injury + Lumbar Muscle Strain,Muscle injuries + Spine problems,Improved,Improved/Completed,79.16666666666666,12350,15600,3250
+PT-1221,68,Low back pain ,Dr. Haneen Tarek,12,4,work schedule,8,300,No device,0,1,2025-12-21,Low Back Pain,Spine problems,Work Schedule,Scheduling Issues,33.33333333333333,1200,3600,2400
+PT-1222,66,low  back pain,Dr. Ahmed Samir,16,12,Personal Reason,4,300,Tecar,500,5,2025-06-10,Low Back Pain,Spine problems,Personal Reasons,Personal/Transportation,75.0,9600,12800,3200
+PT-1223,58,knee arthritis / patellar tendinopathy,Dr. Sara Maged,8,5, Improved ,3,450,Shockwave,500,5,2025-03-20,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,62.5,4750,7600,2850
+PT-1224,35,Achilles Tendinopathy,Dr. Haneen Tarek,16,11,Too expensive,5,300,Shockwave,500,3,2025-03-21,Achilles Tendinopathy,Ankle/Foot problems,Cost,Financial Issues,68.75,8800,12800,4000
+PT-1225,68,ACL Injury,Dr. Haneen Tarek,10,10,SCHEDULING,0,300,No device,0,4,2025-08-09,ACL Injury,Knee problems,Scheduling,Scheduling Issues,100.0,3000,3000,0
+PT-1226,41,Groin Injury,Dr. Mahmoud Said,10,10,IMPROVED,0,300,Tecar,500,5,2025-03-07,Groin Injury,Muscle injuries,Improved,Improved/Completed,100.0,8000,8000,0
+PT-1227,43,Supraspinatus Tendinopathy,Dr. Ahmed Samir,16,15,IMPROVED,1,300,Shockwave,500,4,2025-06-03,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,93.75,12000,12800,800
+PT-1228,40,Shoulder Impingement,Dr. Sara Maged,24,23,improved,1,300,Tecar,500,3,2025-12-18,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,95.83333333333334,18400,19200,800
+PT-1229,60,Plantar Fasciopthy,Dr. Mohamed Ali,20,15,IMPROVED,5,300,Tecar,500,3,2025-06-09,Plantar Fasciopathy,Ankle/Foot problems,Improved,Improved/Completed,75.0,12000,16000,4000
+PT-1230,57,cervical pain / Neck muscle strain ,Dr. Mohamed Ali,24,23,IMPROVED,1,450,Tecar,500,3,2025-04-07,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,95.83333333333334,21850,22800,950
+PT-1231,27,ACL injry / meniscus injury,Dr. Mohamed Ali,8,1,COST,7,450,Tecar,500,2,2025-07-04,ACL Injury + Meniscus Injury,Knee problems,Cost,Financial Issues,12.5,950,7600,6650
+PT-1232,55,Groin Injury,Dr. Sara Maged,12,12,improved,0,300,Tecar,500,5,2025-07-14,Groin Injury,Muscle injuries,Improved,Improved/Completed,100.0,9600,9600,0
+PT-1233,29,acl injury + Patellar Tendinopathy,Dr. Mohamed Ali,18,15,Cost,3,450,Shockwave,500,3,2025-08-27,ACL Injury + Patellar Tendinopathy,Knee problems,Cost,Financial Issues,83.33333333333334,14250,17100,2850
+PT-1234,26,"Knee Arthritis, meniscus injury",Dr. Ahmed Samir,18,11,IMPROVED,7,450,Laser,200,4,2025-11-05,Knee Arthritis + Meniscus Injury,Knee problems,Improved,Improved/Completed,61.111111111111114,7150,11700,4550
+PT-1235,31, Cervical Pain,Dr. Ahmed Samir,16,9,improved,7,300,Tecar,500,5,2025-04-01,Cervical Pain,Spine problems,Improved,Improved/Completed,56.25,7200,12800,5600
+PT-1236,22,Achilles tendinopthy,Dr. Ahmed Samir,24,16, Improved ,8,300,Shockwave,500,4,2025-08-28,Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,66.66666666666666,12800,19200,6400
+PT-1237,20," knee arthritis , Patellar tendinopthy",Dr. Sara Maged,24,22,IMPROVED,2,450,Laser,200,3,2025-12-11,Knee Arthritis + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,91.66666666666666,14300,15600,1300
+PT-1238,37,Neck Muscle Strain,Dr. Sara Maged,8,6,cost ,2,300,Tecar,500,5,2025-07-13,Neck Muscle Strain,Spine problems,Cost,Financial Issues,75.0,4800,6400,1600
+PT-1239,67,meniscus  injury,Dr. Ahmed Samir,18,9,privacy,9,300,Laser,200,2,2025-03-20,Meniscus Injury,Knee problems,Privacy,Privacy Issues,50.0,4500,9000,4500
+PT-1240,35,Groin Injur & hamstring injury,Dr. Mahmoud Said,16,12,WAITING TIME,4,450,Tecar,500,4,2025-02-27,Groin Injury + Hamstring Injury,Muscle injuries,Waiting Time,Service Issues,75.0,11400,15200,3800
+PT-1241,25,Patellar Tendinopathy,Dr. Ahmed Samir,10,9,waiting time,1,300,Tecar,500,4,2025-10-10,Patellar Tendinopathy,Knee problems,Waiting Time,Service Issues,90.0,7200,8000,800
+PT-1242,46,Plantar Fasciopathy,Dr. Haneen Tarek,18,16,improved,2,300,Shockwave,500,4,2025-02-25,Plantar Fasciopathy,Ankle/Foot problems,Improved,Improved/Completed,88.88888888888889,12800,14400,1600
+PT-1243,36, ankle sprain,Dr. Ahmed Samir,10,6,improved,4,300,Laser,200,5,2025-06-05,Ankle Sprain,Ankle/Foot problems,Improved,Improved/Completed,60.0,3000,5000,2000
+PT-1244,25,low back pain,Dr. Mahmoud Said,10,6,no progress ,4,300,Tecar,500,5,2025-06-19,Low Back Pain,Spine problems,No Progress,Clinical Issues,60.0,4800,8000,3200
+PT-1245,26,Achilles Tendinopathy,Dr. Haneen Tarek,16,9,IMPROVED,7,300,Shockwave,500,5,2025-01-05,Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,56.25,7200,12800,5600
+PT-1246,63,Neck muscle strain ,Dr. Sara Maged,18,15,Pain,3,300,Tecar,500,5,2025-02-25,Neck Muscle Strain,Spine problems,Pain,Clinical Issues,83.33333333333334,12000,14400,2400
+PT-1247,23, Cervical Pain & Neck Muscle Strain,Dr. Ahmed Samir,18,1,PRIVACY,17,450,Tecar,500,2,2025-04-09,Cervical Pain + Neck Muscle Strain,Spine problems,Privacy,Privacy Issues,5.555555555555555,950,17100,16150
+PT-1248,47,Patellar tendinopthy,Dr. Sara Maged,10,10,personal reasons,0,300,No device,0,4,2025-04-08,Patellar Tendinopathy,Knee problems,Personal Reasons,Personal/Transportation,100.0,3000,3000,0
+PT-1249,31,Plantar Fasciopathy,Dr. Mohamed Ali,24,20,SCHEDULING ,4,300,Shockwave,500,3,2025-10-20,Plantar Fasciopathy,Ankle/Foot problems,Scheduling,Scheduling Issues,83.33333333333334,16000,19200,3200
+PT-1250,55, rotator cuff tear ,Dr. Sara Maged,10,10,Long waiting,0,300,Shockwave,500,3,2025-07-10,Rotator Cuff Tear,Shoulder problems,Waiting Time,Service Issues,100.0,8000,8000,0
+PT-1251,61,Patellar tendinopthy,Dr. Sara Maged,16,10,improved,6,300,No device,0,4,2025-11-08,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,62.5,3000,4800,1800
+PT-1252,63,Knee Arthritis,Dr. Sara Maged,20,12,IMPROVED,8,300,Laser,200,4,2025-10-22,Knee Arthritis,Knee problems,Improved,Improved/Completed,60.0,6000,10000,4000
+PT-1253,38,Rotator Cuff Tear,Dr. Sara Maged,10,7,no progress ,3,300,Laser,200,4,2025-06-18,Rotator Cuff Tear,Shoulder problems,No Progress,Clinical Issues,70.0,3500,5000,1500
+PT-1254,35,Patellar Tendinopathy,Dr. Mohamed Ali,10,10,improved,0,300,Tecar,500,5,2025-03-16,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,100.0,8000,8000,0
+PT-1255,47,Rotator Cuff Tear,Dr. Sara Maged,18,18,IMPROVED,0,300,No device,0,5,2025-01-15,Rotator Cuff Tear,Shoulder problems,Improved,Improved/Completed,100.0,5400,5400,0
+PT-1256,21, ACL Injury / Patellar Tendinopathy ,Dr. Ahmed Samir,18,18, Improved ,0,450,Shockwave,500,4,2025-01-05,ACL Injury + Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,100.0,17100,17100,0
+PT-1257,66,Lumbar Muscle Strain,Dr. Ahmed Samir,12,10,SCHEDULING ,2,300,No device,0,3,2025-11-11,Lumbar Muscle Strain,Spine problems,Scheduling,Scheduling Issues,83.33333333333334,3000,3600,600
+PT-1258,24, Shoulder Impingement,Dr. Ahmed Samir,16,10,improved,6,300,Shockwave,500,4,2025-02-02,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,62.5,8000,12800,4800
+PT-1259,47,low back pain,Dr. Mahmoud Said,12,11,improved,1,300,No device,0,3,2025-10-13,Low Back Pain,Spine problems,Improved,Improved/Completed,91.66666666666666,3300,3600,300
+PT-1260,21,achilles tendinopathy,Dr. Ahmed Samir,12,8,Lack of privacy,4,300,Laser,200,4,2025-08-12,Achilles Tendinopathy,Ankle/Foot problems,Privacy,Privacy Issues,66.66666666666666,4000,6000,2000
+PT-1261,42,Rotator Cuff Tear + shoulder impingement,Dr. Haneen Tarek,10,10,Personal reasons,0,450,Tecar,500,3,2025-12-26,Rotator Cuff Tear + Shoulder Impingement,Shoulder problems,Personal Reasons,Personal/Transportation,100.0,9500,9500,0
+PT-1262,28,cervical pain,Dr. Mahmoud Said,12,9,improved,3,300,Tecar,500,4,2025-08-12,Cervical Pain,Spine problems,Improved,Improved/Completed,75.0,7200,9600,2400
+PT-1263,33,meniscus  injury,Dr. Sara Maged,18,10,Scheduling,8,300,No device,0,5,2025-06-07,Meniscus Injury,Knee problems,Scheduling,Scheduling Issues,55.55555555555556,3000,5400,2400
+PT-1264,69,Neck muscle strain ,Dr. Haneen Tarek,12,11, Improved ,1,300,Tecar,500,4,2025-11-12,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,91.66666666666666,8800,9600,800
+PT-1265,58,Neck muscle strain ,Dr. Mahmoud Said,8,8,improved,0,300,Tecar,500,5,2025-01-21,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,100.0,6400,6400,0
+PT-1266,56,meniscus  injury,Dr. Mohamed Ali,8,7,IMPROVED,1,300,Tecar,500,5,2025-03-05,Meniscus Injury,Knee problems,Improved,Improved/Completed,87.5,5600,6400,800
+PT-1267,35, rotator cuff tear ,Dr. Mahmoud Said,10,10,Improved,0,300,Tecar,500,4,2025-05-17,Rotator Cuff Tear,Shoulder problems,Improved,Improved/Completed,100.0,8000,8000,0
+PT-1268,54,Ankle sprian,Dr. Sara Maged,10,8,PRIVACY,2,300,Shockwave,500,3,2025-03-13,Ankle Sprain,Ankle/Foot problems,Privacy,Privacy Issues,80.0,6400,8000,1600
+PT-1269,35,cervical pain / neck muscle strain,Dr. Mohamed Ali,12,1,SCHEDULING,11,450,Tecar,500,2,2025-07-21,Cervical Pain + Neck Muscle Strain,Spine problems,Scheduling,Scheduling Issues,8.333333333333332,950,11400,10450
+PT-1270,63,Ankle sprian / Achilles tendinopthy,Dr. Ahmed Samir,16,3,Pain,13,450,Laser,200,1,2025-06-28,Ankle Sprain + Achilles Tendinopathy,Ankle/Foot problems,Pain,Clinical Issues,18.75,1950,10400,8450
+PT-1271,63,Plantar Fasciopthy,Dr. Sara Maged,18,18,Privacy,0,300,Shockwave,500,5,2025-02-19,Plantar Fasciopathy,Ankle/Foot problems,Privacy,Privacy Issues,100.0,14400,14400,0
+PT-1272,52,Patellar Tendinopathy,Dr. Sara Maged,18,13,improved,5,300,No device,0,5,2025-02-20,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,72.22222222222221,3900,5400,1500
+PT-1273,66,Meniscus injur,Dr. Mahmoud Said,16,15,Privacy,1,300,Laser,200,4,2025-10-22,Meniscus Injury,Knee problems,Privacy,Privacy Issues,93.75,7500,8000,500
+PT-1274,48,Shoulder impingment & Supraspinatus tendinopthy,Dr. Ahmed Samir,24,17,No Progress,7,450,Laser,200,4,2025-02-14,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,No Progress,Clinical Issues,70.83333333333334,11050,15600,4550
+PT-1275,43, Groin Injury ,Dr. Mohamed Ali,16,12,Improved,4,300,Tecar,500,5,2025-03-26,Groin Injury,Muscle injuries,Improved,Improved/Completed,75.0,9600,12800,3200
+PT-1276,40,meniscus  injury,Dr. Ahmed Samir,12,12,Improved,0,300,No device,0,4,2025-11-23,Meniscus Injury,Knee problems,Improved,Improved/Completed,100.0,3600,3600,0
+PT-1277,69,ACL Injury + Meniscus injur,Dr. Sara Maged,24,22,SCHEDULING,2,450,Tecar,500,5,2025-05-31,ACL Injury + Meniscus Injury,Knee problems,Scheduling,Scheduling Issues,91.66666666666666,20900,22800,1900
+PT-1278,27,Neck Muscle Strain,Dr. Sara Maged,16,1,WAITING TIME,15,300,Laser,200,2,2025-05-16,Neck Muscle Strain,Spine problems,Waiting Time,Service Issues,6.25,500,8000,7500
+PT-1279,55,Meniscus Injury,Dr. Ahmed Samir,12,7,Personal,5,300,No device,0,5,2025-01-15,Meniscus Injury,Knee problems,Personal Reasons,Personal/Transportation,58.333333333333336,2100,3600,1500
+PT-1280,,ankle sprain,Dr. Mahmoud Said,8,6,Improved,2,300,Shockwave,500,5,2025-09-28,Ankle Sprain,Ankle/Foot problems,Improved,Improved/Completed,75.0,4800,6400,1600
+PT-1281,54,patellar tendinopathy,Dr. Haneen Tarek,18,17,pain ,1,300,No device,0,4,2025-07-09,Patellar Tendinopathy,Knee problems,Pain,Clinical Issues,94.44444444444444,5100,5400,300
+PT-1282,31,Supraspinatus tendinopthy,Dr. Mahmoud Said,18,18,Pain,0,300,Laser,200,3,2025-03-29,Supraspinatus Tendinopathy,Shoulder problems,Pain,Clinical Issues,100.0,9000,9000,0
+PT-1283,23,ACL Injury + Meniscus Injury,Dr. Sara Maged,18,14,Improved,4,450,Laser,200,4,2025-06-11,ACL Injury + Meniscus Injury,Knee problems,Improved,Improved/Completed,77.77777777777779,9100,11700,2600
+PT-1284,40,Low back pain ,Dr. Haneen Tarek,20,16,Work Schedule,4,300,Tecar,500,3,2025-01-08,Low Back Pain,Spine problems,Work Schedule,Scheduling Issues,80.0,12800,16000,3200
+PT-1285,19,acl injury / meniscus  injury ,Dr. Haneen Tarek,24,22,improved,2,450,Tecar,500,4,2025-03-01,ACL Injury + Meniscus Injury,Knee problems,Improved,Improved/Completed,91.66666666666666,20900,22800,1900
+PT-1286,46,Groin Injur + Hamstring Injury ,Dr. Mahmoud Said,18,14, Improved ,4,450,Tecar,500,5,2025-08-31,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,77.77777777777779,13300,17100,3800
+PT-1287,47,groin injury + Hamstring Injury  ,Dr. Mohamed Ali,8,7,Improved,1,450,Laser,200,5,2025-10-08,Groin Injury + Hamstring Injury,Muscle injuries,Improved,Improved/Completed,87.5,4550,5200,650
+PT-1288,20,Patellar tendinopthy,Dr. Haneen Tarek,10,10, Improved ,0,300,No device,0,3,2025-11-05,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,100.0,3000,3000,0
+PT-1289,27,Meniscus Injury,Dr. Ahmed Samir,20,13,IMPROVED,7,300,No device,0,4,2025-02-12,Meniscus Injury,Knee problems,Improved,Improved/Completed,65.0,3900,6000,2100
+PT-1290,40,Achilles tendinopthy,Dr. Ahmed Samir,18,5,Privacy,13,300,Shockwave,500,1,2025-12-23,Achilles Tendinopathy,Ankle/Foot problems,Privacy,Privacy Issues,27.77777777777778,4000,14400,10400
+PT-1291,51,low  back pain,Dr. Ahmed Samir,12,3,Privacy,9,300,Laser,200,2,2025-10-17,Low Back Pain,Spine problems,Privacy,Privacy Issues,25.0,1500,6000,4500
+PT-1292,24,Patellar tendinopthy,Dr. Mohamed Ali,8,8,Improved,0,300,No device,0,4,2025-01-02,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,100.0,2400,2400,0
+PT-1293,69,Achilles tendinopthy,Dr. Mohamed Ali,18,11,improved,7,300,Shockwave,500,4,2025-11-24,Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,61.111111111111114,8800,14400,5600
+PT-1294,34,Groin Injury,Dr. Mahmoud Said,12,10,personal reasons,2,300,No device,0,4,2025-05-12,Groin Injury,Muscle injuries,Personal Reasons,Personal/Transportation,83.33333333333334,3000,3600,600
+PT-1295,56,Meniscus injur,Dr. Mahmoud Said,8,8,Too expensive,0,300,No device,0,5,2025-09-04,Meniscus Injury,Knee problems,Cost,Financial Issues,100.0,2400,2400,0
+PT-1296,39,Hamstring Injur & Lumbar Muscle  Strain,Dr. Mahmoud Said,10,9,Improved,1,450,Laser,200,4,2025-08-08,Hamstring Injury + Lumbar Muscle Strain,Muscle injuries + Spine problems,Improved,Improved/Completed,90.0,5850,6500,650
+PT-1297,46,Plantar Fasciopathy + Achilles tendinopthy,Dr. Mahmoud Said,10,2,no progress ,8,450,Laser,200,1,2025-06-19,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,No Progress,Clinical Issues,20.0,1300,6500,5200
+PT-1298,31, Cervical Pain / Neck Muscle Strain ,Dr. Haneen Tarek,18,12,Improved,6,450,Tecar,500,3,2025-10-14,Cervical Pain + Neck Muscle Strain,Spine problems,Improved,Improved/Completed,66.66666666666666,11400,17100,5700
+PT-1299,58, knee arthritis ,Dr. Mahmoud Said,16,11,Improved,5,300,Shockwave,500,5,2025-07-31,Knee Arthritis,Knee problems,Improved,Improved/Completed,68.75,8800,12800,4000
+PT-1300,60,Neck Muscle Strain,Dr. Mahmoud Said,24,17, Improved ,7,300,Tecar,500,5,2025-04-22,Neck Muscle Strain,Spine problems,Improved,Improved/Completed,70.83333333333334,13600,19200,5600
+PT-1301,44,plantar fasciopathy,Dr. Ahmed Samir,18,10,improved,8,300,No device,0,4,2025-12-06,Plantar Fasciopathy,Ankle/Foot problems,Improved,Improved/Completed,55.55555555555556,3000,5400,2400
+PT-1302,41,plantar fasciopathy,Dr. Ahmed Samir,10,5,Waiting Time,5,300,Shockwave,500,2,2025-02-16,Plantar Fasciopathy,Ankle/Foot problems,Waiting Time,Service Issues,50.0,4000,8000,4000
+PT-1303,30,ankle sprain,Dr. Ahmed Samir,8,6, Improved ,2,300,No device,0,5,2025-03-02,Ankle Sprain,Ankle/Foot problems,Improved,Improved/Completed,75.0,1800,2400,600
+PT-1304,21,low  back pain,Dr. Sara Maged,18,12, Improved ,6,300,Tecar,500,4,2025-04-26,Low Back Pain,Spine problems,Improved,Improved/Completed,66.66666666666666,9600,14400,4800
+PT-1305,23,Plantar Fasciopathy,Dr. Haneen Tarek,8,6,IMPROVED,2,300,Shockwave,500,4,2025-11-19,Plantar Fasciopathy,Ankle/Foot problems,Improved,Improved/Completed,75.0,4800,6400,1600
+PT-1306,39,"shoulder impingement, supraspinatus tendinopathy",Dr. Mahmoud Said,18,13,Improved,5,450,Shockwave,500,5,2025-05-29,Shoulder Impingement + Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,72.22222222222221,12350,17100,4750
+PT-1307,26,"  ACL Injury, Meniscus injur",Dr. Sara Maged,18,10,Improved,8,450,Tecar,500,3,2025-08-15,ACL Injury + Meniscus Injury,Knee problems,Improved,Improved/Completed,55.55555555555556,9500,17100,7600
+PT-1308,53,patellar tendinopathy,Dr. Mohamed Ali,20,12,pain ,8,300,Tecar,500,5,2025-01-04,Patellar Tendinopathy,Knee problems,Pain,Clinical Issues,60.0,9600,16000,6400
+PT-1309,29,knee arthritis & Meniscus injur,Dr. Mohamed Ali,18,10,Lack of privacy,8,450,Tecar,500,5,2025-10-23,Knee Arthritis + Meniscus Injury,Knee problems,Privacy,Privacy Issues,55.55555555555556,9500,17100,7600
+PT-1310,37,Shoulder impingment,Dr. Sara Maged,24,19,improved,5,300,Tecar,500,5,2025-01-10,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,79.16666666666666,15200,19200,4000
+PT-1311,52,"Plantar Fasciopthy, Achilles tendinopthy",Dr. Ahmed Samir,16,15, Improved ,1,450,Shockwave,500,5,2025-10-20,Plantar Fasciopathy + Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,93.75,14250,15200,950
+PT-1312,70,Achilles Tendinopathy,Dr. Ahmed Samir,8,6,improved,2,300,Shockwave,500,4,2025-11-24,Achilles Tendinopathy,Ankle/Foot problems,Improved,Improved/Completed,75.0,4800,6400,1600
+PT-1313,34,Shoulder Impingement,Dr. Mahmoud Said,24,16,IMPROVED,8,300,No device,0,5,2025-07-14,Shoulder Impingement,Shoulder problems,Improved,Improved/Completed,66.66666666666666,4800,7200,2400
+PT-1314,55,"Groin Injury, Hamstring Injur",Dr. Mahmoud Said,12,10,Privacy,2,450,Tecar,500,4,2025-08-26,Groin Injury + Hamstring Injury,Muscle injuries,Privacy,Privacy Issues,83.33333333333334,9500,11400,1900
+PT-1315,21,supraspinatus tendinopathy,Dr. Mohamed Ali,12,12,IMPROVED,0,300,Laser,200,4,2025-01-03,Supraspinatus Tendinopathy,Shoulder problems,Improved,Improved/Completed,100.0,6000,6000,0
+PT-1316,63, Groin Injury  + Hamstring Injur,Dr. Mohamed Ali,18,6,Personal Reason,12,450,Tecar,500,1,2025-05-24,Groin Injury + Hamstring Injury,Muscle injuries,Personal Reasons,Personal/Transportation,33.33333333333333,5700,17100,11400
+PT-1317,48,Achilles Tendinopathy,Dr. Sara Maged,20,19,Personal reasons,1,300,Shockwave,500,4,2025-04-23,Achilles Tendinopathy,Ankle/Foot problems,Personal Reasons,Personal/Transportation,95.0,15200,16000,800
+PT-1318,18,Groin Injury,Dr. Ahmed Samir,18,16,Improved,2,300,Tecar,500,4,2025-11-28,Groin Injury,Muscle injuries,Improved,Improved/Completed,88.88888888888889,12800,14400,1600
+PT-1319,36,patellar tendinopathy,Dr. Ahmed Samir,16,11,improved,5,300,Tecar,500,4,2025-07-08,Patellar Tendinopathy,Knee problems,Improved,Improved/Completed,68.75,8800,12800,4000
+PT-1320,54,Knee arthrits,Dr. Haneen Tarek,18,12,waiting time,6,300,No device,0,5,2025-08-12,Knee Arthritis,Knee problems,Waiting Time,Service Issues,66.66666666666666,3600,5400,1800
