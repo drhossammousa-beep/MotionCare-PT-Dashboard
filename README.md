@@ -19,12 +19,99 @@ An end-to-end data analysis project on one year of patient data from a physical 
 
 ## Cleaning (Python / pandas)
 Script: `PT_Clinic_Cleaning.py` (run from the repository root)
-- **Age:** stripped text such as "18 years" and converted to integer. 5 missing ages were left as missing.
-- **Diagnosis:** fixed misspellings (e.g. *Tendinopthy*, *ACL injry*, *Ankle sprian*), unified separators (`,` `/` `&` `+`) for patients with two diagnoses, and grouped diagnoses into body-region categories.
-- **Therapist, device and drop-off reason:** standardized case, spacing and synonyms (e.g. *Long waiting* → *Waiting Time*, *Too expensive* → *Cost*), then grouped reasons into categories.
-- **Dates:** the raw data mixed four formats. Dashes were month-first (`04-26-2025`), slashes were day-first (`26/07/2025`). Each format is parsed explicitly, because automatic parsing silently swapped day and month for 5 records.
-- **Derived metrics:** Attendance Rate, Actual Revenue, Potential Revenue and Revenue Lost.
-- **Validation checks:** attended ≤ planned, missed = planned − attended, revenue lost ≥ 0, and no duplicate patient IDs.
+
+### 1. Data inspection and initial assessment
+Before cleaning:
+- `df.head()` to preview the records
+- `df.info()` to check column data types
+- `df.shape` to check the size of the dataset
+- `df.isnull().sum()` to find missing values
+- `unique()` on each text column to find inconsistent spellings and formats
+
+### 2. Cleaning and standardization
+
+**Age**
+- Removed extra spaces with `strip()` and the word "years" (e.g. `18 years` → `18`).
+- Converted the values to numbers with `pd.to_numeric()`.
+- Used the nullable `Int64` type, so missing ages stay missing instead of becoming 0.
+- Left the 5 missing ages as missing rather than filling them in.
+
+**Diagnosis**
+- Created a new `Diagnosis_Clean` column and kept the original `Diagnosis` column unchanged.
+- Standardized spacing and letter case.
+- Corrected misspellings, for example:
+  - Tendinopthy → Tendinopathy
+  - ACL Injry → ACL Injury
+  - Ankle Sprian → Ankle Sprain
+  - Rotator Cuff Teer → Rotator Cuff Tear
+- Unified the separators between multiple diagnoses (`,` `/` `&`) to `+`.
+- Standardized the spelling of "ACL" and "Injury".
+
+**Diagnosis categorization**
+
+Created `Diagnosis_Category` to group diagnoses by body region:
+
+| Original diagnoses | Category |
+|---|---|
+| ACL Injury, Meniscus Injury, Knee Arthritis, Patellar Tendinopathy | Knee problems |
+| Rotator Cuff Tear, Shoulder Impingement, Supraspinatus Tendinopathy | Shoulder problems |
+| Low Back Pain, Cervical Pain, Lumbar Muscle Strain, Neck Muscle Strain | Spine problems |
+| Hamstring Injury, Groin Injury | Muscle injuries |
+| Ankle Sprain, Achilles Tendinopathy, Plantar Fasciopathy | Ankle/Foot problems |
+
+- Any diagnosis not in the mapping is labelled **Other**.
+- A patient with two diagnoses from different categories keeps both categories (e.g. *Muscle injuries + Spine problems*), with no duplicates.
+
+**Therapist**
+- Standardized spacing and letter case.
+- Unified the doctors' names, e.g. adding the period after "Dr." (`Dr Sara Maged` → `Dr. Sara Maged`).
+- Kept therapist names as consistent categories for analysis.
+
+**Additional devices**
+- Standardized letter case and spacing.
+- Unified `Shock Wave` → `Shockwave`.
+- Converted `None` and missing values to `No device`, and unified `No Device` → `No device`.
+
+**Drop-off reasons**
+- Created a new `Drop_Reason_Clean` column.
+- Standardized spelling and spacing.
+- Merged similar reasons, for example:
+  - Long Waiting → Waiting Time
+  - Too Expensive → Cost
+  - Personal → Personal Reasons
+  - Pain During Treatment → Pain
+  - Lack Of Privacy → Privacy
+
+Then created `Drop_Reason_Category` to group the reasons:
+
+| Category | Included reasons |
+|---|---|
+| Scheduling Issues | Scheduling, Work Schedule |
+| Clinical Issues | Pain, No Progress |
+| Privacy Issues | Privacy |
+| Service Issues | Waiting Time |
+| Financial Issues | Cost |
+| Personal/Transportation | Personal Reasons, Transportation |
+| Improved/Completed | Improved |
+
+### 3. Date handling
+- Removed extra spaces from the dates.
+- The raw data mixed four formats: ISO (`2025-04-26`), month-first with dashes (`04-26-2025`), day-first with slashes (`26/07/2025`) and day-month name (`22-Aug-2025`).
+- The first version used `pd.to_datetime(format='mixed', errors='coerce')`. This read the slash dates as month-first and silently swapped day and month for 5 records (e.g. `12/03/2025` became 3 December instead of 12 March).
+- The final version parses each format explicitly, so every slash date is read as day-first.
+
+### 4. Derived metrics
+- **Attendance Rate** = Attended ÷ Planned sessions × 100
+- **Actual Revenue** = Attended sessions × (Cost per session + Device cost)
+- **Potential Revenue** = Planned sessions × (Cost per session + Device cost)
+- **Revenue Lost** = Potential − Actual
+
+### 5. Validation checks
+- No duplicate patient IDs
+- Attended sessions ≤ Planned sessions
+- Missed sessions = Planned − Attended
+- Revenue Lost ≥ 0 and Actual Revenue ≤ Potential Revenue
+- Patient ratings compared between low-attendance (≤50%) and other patients
 
 ## Dashboard (Power BI)
 File: `final_powerbi.pbix`
