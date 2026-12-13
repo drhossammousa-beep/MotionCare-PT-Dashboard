@@ -116,25 +116,35 @@ Then created `Drop_Reason_Category` to group the reasons:
 ## Dashboard (Power BI)
 File: `final_powerbi.pbix`
 
-| Page | Focus |
-|---|---|
-| Overview | Headline KPIs, attendance trend, discharge reasons, revenue by therapist |
-| Patients | Attendance by age group, ratings, low-attendance patients |
-| Therapists | Patient load, ratings, drop-off reasons by therapist |
-| Diagnosis | Patients, attendance and missed sessions by diagnosis category |
-| Revenue | Actual vs. potential revenue, revenue by therapist, diagnosis and device |
-| Drop off | Drop-off reasons, lost revenue by reason, drop-off rate by therapist |
+Six pages, each answering one question:
 
-<details>
-<summary>Screenshots of all pages</summary>
+**1. Overview: how is the clinic doing overall?**
+Headline KPIs, attendance trend, discharge reasons, revenue by therapist. *(Shown at the top of this page.)*
+
+**2. Patients: who misses sessions?**
+Attendance by age group, ratings, low-attendance patients.
 
 ![Patients](screenshots/patients.png)
-![Therapists](screenshots/therapists.png)
-![Diagnosis](screenshots/diagnosis.png)
-![Revenue](screenshots/revenue.png)
-![Drop off](screenshots/dropoff.png)
 
-</details>
+**3. Therapists: how do therapists compare?**
+Patient load, ratings, drop-off reasons by therapist.
+
+![Therapists](screenshots/therapists.png)
+
+**4. Diagnosis: which conditions bring the most patients and missed sessions?**
+Patients, attendance and missed sessions by diagnosis category.
+
+![Diagnosis](screenshots/diagnosis.png)
+
+**5. Revenue: how much revenue is realised, and where is it lost?**
+Actual vs. potential revenue, revenue by therapist, diagnosis and device.
+
+![Revenue](screenshots/revenue.png)
+
+**6. Drop-off: why do patients stop coming, and what does it cost?**
+Drop-off reasons, lost revenue by reason, drop-off rate by therapist.
+
+![Drop off](screenshots/dropoff.png)
 
 ## Key findings
 - **Attendance:** patients attended **70.3%** of their planned sessions on average.
